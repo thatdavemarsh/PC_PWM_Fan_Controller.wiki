@@ -8,6 +8,8 @@ I used a fan header extension cable in lieu of through hole mounted connectors b
 
 ![Finished board](https://github.com/thatdavemarsh/PC_PWM_Fan_Controller/blob/master/Finished%20Board.jpg)
 
+I didn't want to direct solder my Nano to the board so I used some riser connectors.
+
 And it works!:
 
 ![Running board](https://github.com/thatdavemarsh/PC_PWM_Fan_Controller/blob/master/Power%20On.jpg)
