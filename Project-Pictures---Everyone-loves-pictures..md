@@ -4,6 +4,8 @@ Bread board development of the project:
 
 Completed Board:
 
+I used a fan header extension cable in lieu of through hole mounted connectors because I didn't have these and I did have the cable.  I just cut it in half and mounted it.
+
 ![Finished board](https://github.com/thatdavemarsh/PC_PWM_Fan_Controller/blob/master/Finished%20Board.jpg)
 
 And it works!:
